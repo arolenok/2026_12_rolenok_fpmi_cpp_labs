@@ -1,10 +1,5 @@
 #include "oop_complex.h"
 
-Complex::Complex() {
-    re_ = 0.0;
-    im_ = 0.0;
-}
-
 Complex::Complex(const double re, const double im) {
     re_ = re;
     im_ = im;
